@@ -1,7 +1,7 @@
 # cp-algorithms
 
 **A large, tested library of the algorithms and data structures competitive programmers use, in pure
-Python: 70 implementations across data structures, graphs, flows and matching, trees, strings, number
+Python: 69 catalogued implementations across data structures, graphs, flows and matching, trees, strings, number
 theory, geometry and dynamic programming. Every one is verified against a brute force on random inputs,
 and each can be exported as self-contained code to paste into a submission.**
 
